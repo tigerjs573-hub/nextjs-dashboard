@@ -1,0 +1,8 @@
+/* 14장 실습 CSS Modules: 이 파일의 클래스 이름은 자동으로 고유해져서 임포트한 콤포넌트에만 적용된다 */
+.shape {
+  height: 0;
+  width: 0;
+  border-bottom: 30px solid black;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+}
